@@ -7,9 +7,9 @@
         <Platforms>x64</Platforms>
         
         <RootNamespace>SlnExplorer</RootNamespace>
-        <Version>3.1.0</Version>
-        <AssemblyVersion>3.1.0.81</AssemblyVersion>
-        <FileVersion>3.1.0.81</FileVersion>
+        <Version>3.2.0</Version>
+        <AssemblyVersion>3.2.0.82</AssemblyVersion>
+        <FileVersion>3.2.0.82</FileVersion>
         <Authors>David Le Bansais</Authors>
         <Product />
         <Description>Explore .sln and .slnx files</Description>

@@ -110,6 +110,7 @@ public static class Program
         Console.WriteLine($"    Test project:     {(project.IsTestProject ? "Yes" : "No")}");
         Console.WriteLine($"    Packable:         {(project.IsNotPackable ? "No" : "Yes")}");
         Console.WriteLine($"    Editor Config:    {(project.IsEditorConfigLinked ? "Linked" : "Not Linked")}");
+        Console.WriteLine($"    Dev. Dependency:  {(project.IsDevelopmentDependency ? "No" : "Yes")}");
 
         DisplayProjectPropertiesPackageReferenceList(project.PackageReferenceList);
     }

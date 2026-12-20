@@ -227,4 +227,9 @@ public partial class Project
     /// Gets the project package tags.
     /// </summary>
     public string PackageTags { get; private set; } = string.Empty;
+
+    /// <summary>
+    /// Gets a value indicating whether the project is a development dependency.
+    /// </summary>
+    public bool IsDevelopmentDependency { get; private set; }
 }

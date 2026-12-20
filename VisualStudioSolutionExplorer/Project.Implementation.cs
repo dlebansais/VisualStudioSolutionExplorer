@@ -121,6 +121,7 @@ public partial class Project
         _ = SetPropertyFromElement(projectElement, "TreatWarningsAsErrors", value => IsTreatWarningsAsErrors = IsStringTrue(value));
         _ = SetPropertyFromElement(projectElement, "IsTestProject", value => IsTestProject = IsStringTrue(value));
         _ = SetPropertyFromElement(projectElement, "IsPackable", value => IsNotPackable = IsStringFalse(value));
+        _ = SetPropertyFromElement(projectElement, "DevelopmentDependency", value => IsDevelopmentDependency = IsStringTrue(value));
     }
 
     private void ParseProjectElementVersion(XElement projectElement)
